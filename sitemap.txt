@@ -3,3 +3,5 @@ https://santndev.github.io/webreader-site/en-us/
 https://santndev.github.io/webreader-site/listen-to-web-pages-android/
 https://santndev.github.io/webreader-site/listen-to-web-pages-android/en/
 https://santndev.github.io/webreader-site/privacy-policy.html
+https://santndev.github.io/webreader-site/listen-to-web-pages-android/fr/
+https://santndev.github.io/webreader-site/listen-to-web-pages-android/pt/
